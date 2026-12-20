@@ -5,7 +5,7 @@ block_cipher = None
 
 
 a = Analysis(
-    ['20261215.py'],
+    ['20261221.py'],
     pathex=[],
     binaries=[('C:\\XIMEA\\API\\Python\\v3\\ximea\\libs\\64bit\\XiApi64.dll', '.'),
         ('C:\\XIMEA\\API\\Python\\v3\\ximea\\libs\\64bit\\XiArrOps64.dll', '.')],
